@@ -68,6 +68,9 @@ dialog input,dialog a,dialog button{display:block;width:100%;padding:.7rem;backg
 .flip em{display:grid;place-items:center;padding:1.5rem;transform:rotateY(180deg);background:linear-gradient(135deg,var(--a),var(--b));color:#05060f;font-weight:600;font-size:1.15rem}
 .live #orb{height:32rem}.live #orb span{font-size:1.2rem}
 @media (max-width:720px){.flips{grid-template-columns:1fr}.live #orb span{font-size:.95rem}}
+main,footer{overflow-x:clip}
+.btn{max-width:100%;overflow-wrap:anywhere}
+@media (max-width:480px){nav{gap:1.1rem;padding:.6rem 1.1rem}.btn{padding:.9rem 1.2rem;font-size:.95rem}h2{font-size:2rem}.step{padding:1.6rem}.step b{font-size:5.5rem}}
 </style></head>
 <body>
 <i id="bar"></i><i id="ring"></i><nav><a href="#method">Method</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
